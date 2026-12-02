@@ -34,6 +34,33 @@ export const verifiedSubmissionOverrides: VerifiedSubmissionOverride[] = [
     notes:
       "Cengage MindTap: Score 25/25 (100%) submitted on Nov 10, 2026 @ 11:33 PM PST. Snapshot proof verified. Notified professor re: Canvas LTI sync delay.",
   },
+  {
+    courseCodeMatch: (code) => code.toLowerCase().includes("214"),
+    titleMatch: (title) => {
+      const t = title.toLowerCase();
+      return (
+        t.includes("configuring hosts on a routed network") ||
+        t.includes("network simulation 12-1") ||
+        t.includes("lab 6-2") ||
+        t.includes("lab: 6-2")
+      );
+    },
+    notes:
+      "LabConnection (Guide to Networking Essentials 9th Ed, Lab 6-2): 100% completed on Fri Nov 13, 2026. Snapshot proof verified. Notified professor re: Canvas LTI sync delay.",
+  },
+  {
+    courseCodeMatch: (code) => code.toLowerCase().includes("214"),
+    titleMatch: (title) => {
+      const t = title.toLowerCase();
+      return (
+        t.includes("chapter 12 network management and administration") ||
+        t.includes("quiz: chapter 12") ||
+        t.includes("quiz chapter 12")
+      );
+    },
+    notes:
+      "Cengage MindTap: Score 24/24 (100%) submitted on Nov 13, 2026 @ 8:21 AM PST. Snapshot proof verified. Notified professor re: Canvas LTI sync delay.",
+  },
 ];
 
 export function findVerifiedSubmissionOverride(

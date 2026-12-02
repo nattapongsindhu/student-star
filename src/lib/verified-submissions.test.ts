@@ -24,6 +24,24 @@ describe("verified external submissions reconciliation", () => {
     expect(match?.notes).toContain("Cengage MindTap");
   });
 
+  it("matches CIS 214 Configuring Hosts on a Routed Network lab", () => {
+    const match = findVerifiedSubmissionOverride(
+      "CIS 214",
+      "Network Simulation 12-1: Configuring Hosts on a Routed Network",
+    );
+    expect(match).toBeDefined();
+    expect(match?.notes).toContain("LabConnection");
+  });
+
+  it("matches CIS 214 Chapter 12 Quiz", () => {
+    const match = findVerifiedSubmissionOverride(
+      "CIS 214",
+      "Quiz: Chapter 12 Network Management and Administration",
+    );
+    expect(match).toBeDefined();
+    expect(match?.notes).toContain("Cengage MindTap");
+  });
+
   it("reconciles unsubmitted assignment to USER_MARKED_SUBMITTED with 100% progress", () => {
     const mockAssignment: Assignment = {
       id: "canvas-12345",
