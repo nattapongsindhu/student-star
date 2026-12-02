@@ -42,6 +42,12 @@ describe("verified external submissions reconciliation", () => {
     expect(match?.notes).toContain("Cengage MindTap");
   });
 
+  it("matches CS 119 Lab 6: Freebee", () => {
+    const match = findVerifiedSubmissionOverride("CS 119", "Lab 6: Freebee");
+    expect(match).toBeDefined();
+    expect(match?.notes).toContain("10/10");
+  });
+
   it("reconciles unsubmitted assignment to USER_MARKED_SUBMITTED with 100% progress", () => {
     const mockAssignment: Assignment = {
       id: "canvas-12345",

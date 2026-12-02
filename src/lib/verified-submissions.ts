@@ -61,6 +61,15 @@ export const verifiedSubmissionOverrides: VerifiedSubmissionOverride[] = [
     notes:
       "Cengage MindTap: Score 24/24 (100%) submitted on Nov 13, 2026 @ 8:21 AM PST. Snapshot proof verified. Notified professor re: Canvas LTI sync delay.",
   },
+  {
+    courseCodeMatch: (code) => code.toLowerCase().includes("119"),
+    titleMatch: (title) => {
+      const t = title.toLowerCase();
+      return t.includes("lab 6: freebee") || t.includes("freebee");
+    },
+    notes:
+      "CS 119 Lab 6: Freebee — Professor awards 10/10 automatically (no submission required).",
+  },
 ];
 
 export function findVerifiedSubmissionOverride(
