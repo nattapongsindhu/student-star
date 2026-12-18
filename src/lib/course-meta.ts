@@ -177,6 +177,11 @@ export function instructorEmailFor(course: Course): string | null {
   if (course.code === "FAM CS 021") return "bigelooe@lacitycollege.edu";
   if (course.code === "CS 119" || course.code === "CS 116") return "abdelrmf@lacitycollege.edu";
   if (course.code === "MATH 261S") return "duongph@lacitycollege.edu";
+  if (course.code === "CIS 214") return "nezhadfa@piercecollege.edu";
+  if (course.code === "CIS 166" || course.code === "CIS 211") return "prattap@laccd.edu";
+  if (course.code === "CIS 162" || course.code === "CIS 170") return "lampanrs@lahc.edu";
+  if (course.code === "ASIAN 001") return "buic@laccd.edu";
+  if (course.code === "CIS 191") return "loneyaj@lattc.edu";
   if (
     course.code === "CIS 210" ||
     course.code === "CIS 112" ||
