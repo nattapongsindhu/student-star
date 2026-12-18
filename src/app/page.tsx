@@ -472,7 +472,7 @@ function TermSwitcher({ selectedTabId, selectedTerm }: { selectedTabId: string; 
           href="/professors"
         >
           <GraduationCap className="h-4 w-4 text-teal-700" />
-          <span>Professor Intel</span>
+          <span>Rate My Professor</span>
           <span className="rounded bg-teal-200/80 px-1.5 py-0.5 text-[10px] font-bold uppercase text-teal-950">
             Planner
           </span>
