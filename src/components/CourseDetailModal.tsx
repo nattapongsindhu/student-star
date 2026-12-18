@@ -8,8 +8,19 @@ type CourseDetailCardProps = {
   course: Course;
 };
 
+function sessionBadgeFor(code: string): { label: string; className: string } | null {
+  if (code === "CIS 212") {
+    return { label: "1st 8 Weeks", className: "bg-sky-50 text-sky-800 border-sky-200" };
+  }
+  if (code === "CS 119" || code === "CIS 213") {
+    return { label: "2nd 8 Weeks", className: "bg-amber-50 text-amber-800 border-amber-200" };
+  }
+  return null;
+}
+
 export function CourseDetailCard({ assignments, course }: CourseDetailCardProps) {
   const outcome = courseOutcome(course);
+  const sessionBadge = sessionBadgeFor(course.code);
   const activeAssignments = assignments.filter((assignment) => assignment.status !== "CANCELLED");
   const completedAssignments = activeAssignments.filter(
     (assignment) =>
@@ -27,9 +38,16 @@ export function CourseDetailCard({ assignments, course }: CourseDetailCardProps)
     >
       <div className="flex items-start justify-between gap-2">
         <div>
-          <p className="text-sm font-semibold" style={{ color: course.color }}>
-            {course.code}
-          </p>
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="text-sm font-semibold" style={{ color: course.color }}>
+              {course.code}
+            </p>
+            {sessionBadge ? (
+              <span className={`inline-flex rounded border px-1.5 py-0.5 text-[11px] font-semibold ${sessionBadge.className}`}>
+                {sessionBadge.label}
+              </span>
+            ) : null}
+          </div>
           <h3 className="mt-1 text-base font-semibold leading-snug">{displayCourseTitleFor(course)}</h3>
         </div>
         <ArrowRight className="mt-1 h-4 w-4 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-slate-700" />
