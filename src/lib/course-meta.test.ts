@@ -75,8 +75,8 @@ describe("course metadata helpers", () => {
     expect(classTypeLinesFor(courseById("cis-214"))).toEqual(["Online", "Tue 15:00-17:00"]);
     expect(classTypeLinesFor(courseById("cs-119"))).toEqual(["Online", "(Asynchronous)"]);
     expect(classTypeLinesFor(courseById("co-tech-002"))).toEqual([
-      "Planned course from Student Educational Plan",
-      "schedule TBA",
+      "Online (Asynchronous) · LEC C01 #10558",
+      "C01A #10559 (6h 50m/wk TBA)",
     ]);
   });
 
