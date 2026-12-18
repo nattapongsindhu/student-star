@@ -167,6 +167,8 @@ export function instructorFor(course: Course) {
   if (course.code === "CIS 162") return "Raynaldo Lampano";
   if (course.code === "CIS 214") return "Farahnaz Nezhad";
   if (course.code === "CS 119") return "Mohammed Abdelrahim";
+  if (course.code === "CS 116") return "Mohammed Abdelrahim";
+  if (course.code === "MATH 261S") return "Phuong Duong";
   if (course.code === "FAM CS 021") return "Orville Bigelow";
   return "Pending";
 }

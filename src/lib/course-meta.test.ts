@@ -39,6 +39,8 @@ describe("course metadata helpers", () => {
     expect(instructorFor(courseById("cis-170"))).toBe("Raynaldo Lampano");
     expect(instructorFor(courseById("cis-191"))).toBe("Andrea Loney");
     expect(instructorFor(courseById("cs-119"))).toBe("Mohammed Abdelrahim");
+    expect(instructorFor(courseById("cs-116"))).toBe("Mohammed Abdelrahim");
+    expect(instructorFor(courseById("math-261s"))).toBe("Phuong Duong");
     expect(instructorFor(courseById("cis-214"))).toBe("Farahnaz Nezhad");
     expect(instructorFor(courseById("fam-cs-021"))).toBe("Orville Bigelow");
   });

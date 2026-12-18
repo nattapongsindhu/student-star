@@ -95,6 +95,34 @@ const fixedBlocks: ScheduleBlock[] = [
     meetingLabel: "15:00-17:00",
     time: "15:00-17:00",
   },
+  {
+    courseCode: "MATH 261S",
+    day: "mon",
+    location: "Zoom (Webcam Required)",
+    meetingLabel: "16:00-18:20 (LEC)",
+    time: "16:00-18:20",
+  },
+  {
+    courseCode: "MATH 261S",
+    day: "mon",
+    location: "Zoom (Webcam Required)",
+    meetingLabel: "18:30-19:35 (LAB)",
+    time: "18:30-19:35",
+  },
+  {
+    courseCode: "MATH 261S",
+    day: "wed",
+    location: "Zoom (Webcam Required)",
+    meetingLabel: "16:00-18:20 (LEC)",
+    time: "16:00-18:20",
+  },
+  {
+    courseCode: "MATH 261S",
+    day: "wed",
+    location: "Zoom (Webcam Required)",
+    meetingLabel: "18:30-19:35 (LAB)",
+    time: "18:30-19:35",
+  },
 ];
 
 const fixedCourseCodes = new Set(fixedBlocks.map((block) => block.courseCode));
