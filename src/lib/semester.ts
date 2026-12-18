@@ -233,7 +233,7 @@ export const seedCourses: Course[] = [
     id: "cs-119",
     canvas_course_id: null,
     code: "CS 119",
-    title: "Python Programming",
+    title: "Programming in Python",
     term_label: "Fall 2026",
     course_status: "upcoming",
     campus: "City Online",
