@@ -176,6 +176,15 @@ export function instructorFor(course: Course) {
 export function instructorEmailFor(course: Course): string | null {
   if (course.code === "FAM CS 021") return "BIGELOOE@LACITYCOLLEGE.EDU";
   if (course.code === "CS 119" || course.code === "CS 116") return "ABDELRMF@LACITYCOLLEGE.EDU";
+  if (
+    course.code === "CIS 210" ||
+    course.code === "CIS 112" ||
+    course.code === "CO TECH 002" ||
+    course.code === "CIS 212" ||
+    course.code === "CIS 213"
+  ) {
+    return "yazdanm@lacitycollege.edu";
+  }
   return null;
 }
 
