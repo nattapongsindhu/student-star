@@ -7,6 +7,7 @@ import {
   classTypeSummaryFor,
   displayCourseTitleFor,
   courseOutcome,
+  instructorEmailFor,
   instructorFor,
   professorRatingLineFor,
   pointsLabel,
@@ -113,6 +114,14 @@ export default async function CoursePage({ params, searchParams }: CoursePagePro
                   <>
                     <span>{instructorFor(course)}</span>
                     <span className="mt-1 block text-xs font-semibold text-slate-500">({professorRatingLineFor(course)})</span>
+                    {instructorEmailFor(course) ? (
+                      <a
+                        className="mt-1 block text-xs font-medium text-teal-800 hover:underline"
+                        href={`mailto:${instructorEmailFor(course)}`}
+                      >
+                        {instructorEmailFor(course)}
+                      </a>
+                    ) : null}
                   </>
                 }
               />

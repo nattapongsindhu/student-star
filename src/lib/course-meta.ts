@@ -173,6 +173,11 @@ export function instructorFor(course: Course) {
   return "Pending";
 }
 
+export function instructorEmailFor(course: Course): string | null {
+  if (course.code === "FAM CS 021") return "BIGELOOE@LACITYCOLLEGE.EDU";
+  return null;
+}
+
 export type ProfessorRating = {
   checkedOn: string;
   difficulty: string | null;
