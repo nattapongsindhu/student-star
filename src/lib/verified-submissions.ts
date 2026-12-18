@@ -70,6 +70,12 @@ export const verifiedSubmissionOverrides: VerifiedSubmissionOverride[] = [
     notes:
       "CS 119 Lab 6: Freebee — Professor awards 10/10 automatically (no submission required).",
   },
+  {
+    courseCodeMatch: (code) => code.toLowerCase().includes("214"),
+    titleMatch: (title) => title.trim().toLowerCase() === "cengage mindtap",
+    notes:
+      "CIS 214 Cengage MindTap (LTI launch link): Errored since day 1; reported to professor and forwarded to Cengage Support. Marked submitted to clear false pending alert.",
+  },
 ];
 
 export function findVerifiedSubmissionOverride(

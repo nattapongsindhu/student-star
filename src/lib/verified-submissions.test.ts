@@ -48,6 +48,12 @@ describe("verified external submissions reconciliation", () => {
     expect(match?.notes).toContain("10/10");
   });
 
+  it("matches CIS 214 Cengage MindTap broken LTI link", () => {
+    const match = findVerifiedSubmissionOverride("CIS 214", "Cengage MindTap");
+    expect(match).toBeDefined();
+    expect(match?.notes).toContain("Cengage Support");
+  });
+
   it("reconciles unsubmitted assignment to USER_MARKED_SUBMITTED with 100% progress", () => {
     const mockAssignment: Assignment = {
       id: "canvas-12345",
