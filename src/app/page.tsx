@@ -468,12 +468,12 @@ function TermSwitcher({ selectedTabId, selectedTerm }: { selectedTabId: string; 
         })}
         <div className="mx-1 h-5 w-[1px] self-center bg-slate-300" />
         <Link
-          className="flex items-center gap-2 rounded-lg border border-teal-200/80 bg-teal-50 px-3 py-2 text-sm font-semibold text-teal-950 transition-colors hover:bg-teal-100"
+          className="flex items-center gap-2 rounded-lg border border-cyan-400 bg-cyan-50 px-3 py-2 text-sm font-semibold text-cyan-950 shadow-[0_0_12px_rgba(34,211,238,0.45)] transition-colors hover:bg-cyan-100"
           href="/professors"
         >
-          <GraduationCap className="h-4 w-4 text-teal-700" />
+          <GraduationCap className="h-4 w-4 text-cyan-600" />
           <span>Rate My Professor</span>
-          <span className="rounded bg-teal-200/80 px-1.5 py-0.5 text-[10px] font-bold uppercase text-teal-950">
+          <span className="rounded bg-cyan-300/80 px-1.5 py-0.5 text-[10px] font-bold uppercase text-cyan-950">
             Planner
           </span>
         </Link>
