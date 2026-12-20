@@ -12,7 +12,7 @@ function sessionBadgeFor(code: string): { label: string; className: string } | n
   if (code === "CIS 212") {
     return { label: "1st 8 Weeks", className: "bg-sky-50 text-sky-800 border-sky-200" };
   }
-  if (code === "CS 119" || code === "CIS 213" || code === "HEALTH 101") {
+  if (code === "CS 119" || code === "CIS 213" || code === "HEALTH 101" || code === "ASIAN 001") {
     return { label: "2nd 8 Weeks", className: "bg-amber-50 text-amber-800 border-amber-200" };
   }
   return null;
