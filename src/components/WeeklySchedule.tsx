@@ -190,7 +190,7 @@ export function WeeklySchedule({ courses }: { courses: Course[] }) {
                     const course = coursesByCode.get(block.courseCode);
 
                     return (
-                      <article className="rounded-md bg-white p-2.5 shadow-sm" key={`${block.courseCode}-${block.day}`}>
+                      <article className="rounded-md bg-white p-2.5 shadow-sm" key={`${block.courseCode}-${block.day}-${block.time}`}>
                         <p className="text-xs font-semibold text-slate-950">{block.courseCode}</p>
                         <p className="mt-1 text-[11px] leading-snug text-slate-600">
                           {course ? compactCourseTitleFor(course) : block.courseCode}
