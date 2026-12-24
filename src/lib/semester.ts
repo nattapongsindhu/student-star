@@ -199,7 +199,7 @@ export const seedCourses: Course[] = [
     id: "cis-166",
     canvas_course_id: null,
     code: "CIS 166",
-    title: "Computer Security I",
+    title: "Computer Forensics I",
     term_label: "Fall 2026",
     course_status: "active",
     campus: "City Online",
