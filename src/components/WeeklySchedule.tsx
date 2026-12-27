@@ -123,6 +123,18 @@ const fixedBlocks: ScheduleBlock[] = [
     meetingLabel: "18:30-19:35 (LAB)",
     time: "18:30-19:35",
   },
+  {
+    courseCode: "CO TECH 002",
+    day: "mon",
+    location: "Zoom",
+    time: "09:00-11:00",
+  },
+  {
+    courseCode: "CO TECH 002",
+    day: "wed",
+    location: "Zoom",
+    time: "09:00-11:00",
+  },
 ];
 
 const fixedCourseCodes = new Set(fixedBlocks.map((block) => block.courseCode));
