@@ -147,6 +147,7 @@ export function classTypeSummaryFor(course: Course) {
 
 export function campusDisplayFor(course: Course) {
   if (course.code === "CIS 112") return "LACC FH-201";
+  if (course.code === "CO TECH 002") return "City-Online\nMo/We 09:00-11:00";
   return course.campus;
 }
 
