@@ -102,6 +102,7 @@ export function compactCourseTitleFor(course: Course) {
   if (course.code === "CIS 166") return "Computer Forensics I";
   if (course.code === "CIS 214") return "Network+";
   if (course.code === "CIS 162") return "Cyber Security I";
+  if (course.code === "CO TECH 002") return "Intro to Electronics";
   return course.title;
 }
 
